@@ -1,0 +1,37 @@
+{
+  "title": "Quantum Computing Challenge 2026",
+  "event": "Qiskit Fall Fest 2026",
+  "start_date": "2026-11-22",
+  "end_date": "2026-11-23",
+  "venue": "Academy 32, Riyadh, Saudi Arabia",
+  "placement": 2,
+  "award_type": "team",
+  "team": "NullByte",
+  "participant": "Hussam Alshalahi",
+  "project": "The Phantom Fault",
+  "technical_focus": [
+    "Quantum Hadamard Edge Detection (QHED)",
+    "Seismic image analysis",
+    "Geological fault detection"
+  ],
+  "sources": [
+    {
+      "label": "Saudi Quantum Computing Association event announcement",
+      "url": "https://ae.linkedin.com/posts/saudi-quantum-computing-association_%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D9%84%D8%AD%D9%88%D8%B3%D8%A8%D8%A9%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A92026-%D8%AD%D9%88%D8%B3%D8%A8%D8%A9%D8%A7%D9%84%D9%83%D9%85-qiskitfallfest-activity-7528409121146945537-zTCO",
+      "supports": "Event details"
+    },
+    {
+      "label": "Khulud Almutairi public activity",
+      "url": "https://sa.linkedin.com/in/khulud-almutairi-493501251",
+      "supports": "Team ranking and participant name",
+      "access_note": "Indexed event recap on public profile activity"
+    },
+    {
+      "label": "Alanoud Alwehaibi's project recap visible in Ahad Alghuraybi's public activity",
+      "url": "https://sa.linkedin.com/in/ahad-alghuraybi-6a9091277",
+      "supports": "Project name and technical approach",
+      "access_note": "Indexed teammate recap on public profile activity"
+    }
+  ],
+  "source_check_date": "2026-12-16"
+}
