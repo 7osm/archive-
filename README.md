@@ -12,7 +12,7 @@ A chronological record of my research, experiments, technical milestones, and do
 
 | Date | Record | Area |
 | --- | --- | --- |
-| May 03 | [Bitcoin support analysis — independently archived](2022/bitcoin-support/README.md) | Quantitative analysis · historical market data |
+| May 03 | [My accidental research dataset cameo](2022/bitcoin-support/README.md) | Research dataset · BTC |
 
 Each entry records the original context, supporting evidence, and reproducible technical artifacts when available.
 
